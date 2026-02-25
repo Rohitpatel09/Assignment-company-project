@@ -1,0 +1,109 @@
+.offerings-section {
+  background: #f5f6f7;
+  padding: 80px 30px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+
+.heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.heading h2 {
+  font-size: 32px;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.heading h3 {
+  font-size: 30px;
+  color: #f59e0b;
+  margin-bottom: 10px;
+}
+
+.heading p {
+  color: #64748b;
+}
+
+
+.content-area {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: start;
+}
+
+
+.image-area {
+  position: relative;
+}
+
+.image-area img {
+  width: 100%;
+  border-radius: 18px;
+}
+
+.contact-btn {
+  margin-top: 20px;
+  background: linear-gradient(45deg, #f59e0b, #ff7a00);
+  border: none;
+  padding: 14px 28px;
+  color: white;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+.text-area h4 {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #0f172a;
+}
+
+.text-area ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 15px 0 25px;
+}
+
+.text-area li {
+  margin-bottom: 10px;
+  padding-left: 28px;
+  position: relative;
+  color: #475569;
+  line-height: 1.6;
+}
+
+
+.text-area li::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: #f59e0b;
+  border-radius: 50%;
+  position: absolute;
+  left: 0;
+  top: 8px;
+}
+
+
+@media (max-width: 900px) {
+  .content-area {
+    grid-template-columns: 1fr;
+  }
+
+  .heading h2 {
+    font-size: 26px;
+  }
+
+  .heading h3 {
+    font-size: 24px;
+  }
+}

@@ -1,0 +1,109 @@
+.cert-section {
+  padding: 100px 5%;
+  background-color: #ffffff;
+}
+
+.cert-header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.trust-badge {
+  display: inline-block;
+  padding: 10px 24px;
+  background-color: #fff4e5;
+  color: #1a1a1a;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.cert-title {
+  font-size: clamp(32px, 5vw, 56px);
+  color: #0d121f;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.yellow-text {
+  color: #ffcc00;
+}
+
+.cert-subtitle {
+  color: #64748b;
+  max-width: 750px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* Grid Logic */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 32px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* Card Styling */
+.cert-card {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 20px;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  display: flex;
+  flex-direction: column;
+}
+
+.cert-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.06);
+}
+
+/* Image Logic: Keeps aspect ratio without cropping */
+.cert-image-wrapper {
+  background-color: #fcfcfc;
+  padding: 40px;
+  height: 450px; /* Fixed height for consistency */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.cert-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain; /* Ensures the whole certificate is visible */
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,0.1));
+}
+
+.cert-footer {
+  padding: 24px;
+  border-top: 1px solid #f8f8f8;
+}
+
+.cert-name {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #1e293b;
+  margin: 0 0 6px 0;
+}
+
+.cert-type {
+  font-size: 0.95rem;
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+@media (max-width: 480px) {
+  .cert-grid {
+    grid-template-columns: 1fr;
+  }
+  .cert-image-wrapper {
+    height: 350px;
+    padding: 20px;
+  }
+}

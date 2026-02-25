@@ -1,0 +1,220 @@
+.footer {
+  background: #f4f4f6;
+  padding: 80px;
+  color: #1f2d4a;
+  font-family: sans-serif;
+}
+
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 60px;
+}
+
+.footer-logo {
+  width: 160px;
+  margin-bottom: 20px;
+}
+
+.footer-about p {
+  color: #5f6b85;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1f2d4a;
+  font-size: 14px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.icon:hover {
+  background: #f0a500;
+  color: white;
+}
+
+
+.footer-column h3 {
+  margin-bottom: 20px;
+  font-size: 18px;
+  position: relative;
+}
+
+.footer-column h3::before {
+  content: "";
+  position: absolute;
+  left: -15px;
+  top: 6px;
+  width: 4px;
+  height: 18px;
+  background: #f0a500;
+  border-radius: 3px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column li {
+  margin-bottom: 12px;
+  color: #5f6b85;
+  cursor: pointer;
+}
+
+.footer-column li:hover {
+  color: #f0a500;
+}
+
+.contact-info li {
+  cursor: default;
+}
+
+
+.divider {
+  height: 1px;
+  background: #ddd;
+  margin: 60px 0;
+}
+
+
+.newsletter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.newsletter h2 {
+  margin-bottom: 15px;
+}
+
+.newsletter p {
+  color: #5f6b85;
+}
+
+.subscribe-box {
+  display: flex;
+  gap: 15px;
+}
+
+.subscribe-box input {
+  padding: 14px 20px;
+  width: 280px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+.subscribe-box button {
+  padding: 14px 28px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(90deg, #f7b500, #ff7a00);
+  transition: 0.3s;
+}
+
+.subscribe-box button:hover {
+  transform: scale(1.05);
+}
+
+
+.footer-bottom {
+  margin-top: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #5f6b85;
+  font-size: 14px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 30px;
+}
+
+.footer-links span {
+  cursor: pointer;
+}
+
+.footer-links span:hover {
+  color: #f0a500;
+}
+
+.subscribe-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 14px 26px;
+  border: none;
+  border-radius: 10px;
+
+  font-weight: 600;
+  font-size: 15px;
+
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(90deg, #f7b500, #ff7a00);
+
+  transition: all 0.3s ease;
+}
+
+.subscribe-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 140, 0, 0.25);
+}
+
+.btn-icon {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons a {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #1e1e1e;
+  color: white;
+
+  font-size: 16px;
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  background: linear-gradient(90deg, #f7b500, #ff7a00);
+  transform: translateY(-3px);
+}
